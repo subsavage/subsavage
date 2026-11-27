@@ -6,13 +6,13 @@
 
 - 🔭 I’m currently working on [Anomaly](https://github.com/subsavage/Anomaly)
 
-- 🌱 I’m currently learning **Flutter,Firebase and FastAPI**
+- 🌱 I’m proficient in **Flutter** and diving more into Android ecosystems
 
 - 💬 Ask me about **Android, Flutter**
 
 - 📫 How to reach me **harshitproff4@gmail.com**
 
-- 📄 Know about my experiences [Here](https://drive.google.com/file/d/1a4P9HsEjeFjxwvWcyIn714Yu_weg5Vyi/view?usp=sharing)
+- 📄 Know about my experiences [Here](https://www.linkedin.com/in/harshit-srivast-ava/)
 
 - ⚡ Fun fact **I am a jack of a ton of trades**
 
